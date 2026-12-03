@@ -1,8 +1,11 @@
 // Check that the confirmation page was reached after form submission
 const params = new URLSearchParams(window.location.search);
 
-if (params.has("product") && params.has("rating") && params.has("installation")) {
-
+if (
+    params.has("product") &&
+    params.has("rating") &&
+    params.has("installationDate")
+) {
     // Get the existing review count
     let reviewCount = Number(localStorage.getItem("reviewCount")) || 0;
 
@@ -16,6 +19,7 @@ if (params.has("product") && params.has("rating") && params.has("installation"))
     document.querySelector("#reviewCount").textContent = reviewCount;
 
 } else {
+    // Display the existing review count without increasing it
     document.querySelector("#reviewCount").textContent =
         Number(localStorage.getItem("reviewCount")) || 0;
 }

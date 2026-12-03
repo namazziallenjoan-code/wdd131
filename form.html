@@ -18,6 +18,7 @@
 <body>
     <header>
         <h1>Product Review</h1>
+        <p>* Required fields</p>
     </header>
 
     <main>
@@ -26,12 +27,12 @@
         <form method="get" action="review.html">
 
             <label for="product">Product Name</label>
-            <select id="product" name="product" required>
+            <select id="product" name="product *" required>
                 <option value="" disabled selected>Select a Product ...</option>
             </select>
 
             <fieldset>
-                <legend>Overall Rating</legend>
+                <legend>Overall Rating *</legend>
 
                 <label for="rating1">★</label>
                 <input type="radio" id="rating1" name="rating" value="1" required>
@@ -49,7 +50,7 @@
                 <input type="radio" id="rating5" name="rating" value="5" required>
             </fieldset>
 
-            <label for="installationDate">Date of Installation</label>
+            <label for="installationDate">Date of Installation *</label>
             <input type="date" id="installationDate"
                 name="installationDate" required>
 

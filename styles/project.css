@@ -1,0 +1,582 @@
+/* General styles */
+:root {
+    --primary-color: #173b35;
+    --accent-color: #f4c66a;
+    --background-color: #f7f5ef;
+    --text-color: #263238;
+    --white-color: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Lora", serif;
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* Header and navigation */
+
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo {
+    color: var(--white-color);
+    font-family: "Lora", serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    list-style: none;
+}
+
+nav a {
+    color: var(--white-color);
+    font-weight: 500;
+}
+
+nav a:hover,
+nav a:focus,
+footer a:hover {
+    color: var(--accent-color);
+}
+
+/* Hero section */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 4rem 8%;
+    background:
+        linear-gradient(rgba(10, 30, 27, 0.72), rgba(10, 30, 27, 0.72)),
+        url("../images/hero4.PNG");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-tagline {
+    color: #F4C66A;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-family: "Lora", serif;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.hero-content > p:not(.hero-tagline) {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #F4C66A;
+    color: #173B35;
+    padding: 0.9rem 1.8rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: #ffffff;
+}
+
+@media screen and (max-width: 600px) {
+    .hero {
+        min-height: 450px;
+        padding: 3rem 6%;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+}
+
+.eyebrow {
+    color: var(--accent-color);
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 1.2rem;
+}
+
+.hero-content > p:not(.eyebrow) {
+    margin-bottom: 2rem;
+}
+
+/* Buttons */
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.primary-button {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+.secondary-button {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.primary-button:hover,
+.secondary-button:hover {
+    opacity: 0.85;
+}
+
+/* General sections */
+
+.section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 5%;
+}
+
+.intro {
+    text-align: center;
+    max-width: 900px;
+}
+
+.intro h2,
+.section-heading h2,
+.benefits h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Car cards */
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.5rem;
+}
+
+.car-card {
+    background-color: var(--white-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgb(0 0 0 / 10%);
+}
+
+.car-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.car-card-content {
+    padding: 1.2rem;
+}
+
+.car-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.7rem;
+}
+
+.car-card p {
+    margin-bottom: 0.8rem;
+}
+
+.car-link {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.center-button {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* Benefits */
+
+.benefits {
+    background-color: #e8eee8;
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.benefit-grid article {
+    background-color: var(--white-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.benefit-grid h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.7rem;
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 2rem;
+}
+
+footer a {
+    color: var(--accent-color);
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 4px;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    .hero {
+        padding: 4rem 1.2rem;
+    }
+
+    .section-container {
+        padding: 3rem 1.2rem;
+    }
+}
+
+/* Page banner */
+
+.page-banner {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+.page-banner h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 1rem;
+}
+
+.page-banner p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Car search form */
+
+.search-form {
+    max-width: 650px;
+    margin: 0 auto 2.5rem;
+}
+
+.search-form label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.search-controls {
+    display: flex;
+    gap: 0.7rem;
+}
+
+.search-controls input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.9rem;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.search-controls button {
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+.car-card details {
+    margin-top: 1rem;
+    border-top: 1px solid #ddd;
+    padding-top: 0.8rem;
+}
+
+.car-card summary {
+    color: var(--primary-color);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.car-card details p {
+    margin-top: 0.7rem;
+}
+
+/* Small screens */
+
+@media screen and (max-width: 480px) {
+    .search-controls {
+        flex-direction: column;
+    }
+
+    .search-controls button {
+        width: 100%;
+    }
+}
+/* Customer review form */
+
+.review-form {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: var(--white-color);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgb(0 0 0 / 8%);
+}
+
+.review-form fieldset {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.review-form legend {
+    color: var(--primary-color);
+    font-weight: 700;
+    padding: 0 0.5rem;
+}
+
+.review-form label {
+    display: block;
+    font-weight: 700;
+    margin: 1rem 0 0.4rem;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    padding: 0.85rem;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+    background-color: var(--white-color);
+}
+
+.review-form textarea {
+    resize: vertical;
+}
+
+.review-form input:focus,
+.review-form select:focus,
+.review-form textarea:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+.review-form button {
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+#form-message {
+    margin-top: 1rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* Submitted reviews */
+
+.review-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.review-card {
+    background-color: var(--white-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 5px solid var(--accent-color);
+    box-shadow: 0 3px 12px rgb(0 0 0 / 8%);
+}
+
+.review-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.review-rating {
+    color: #9a6900;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+}
+
+.review-date {
+    color: #555;
+    font-size: 0.85rem;
+    margin-top: 1rem;
+}
+
+/* Mobile review form */
+
+@media screen and (max-width: 600px) {
+    .review-form {
+        padding: 1rem;
+    }
+}
+/* References Page */
+
+.references-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 3rem auto;
+}
+
+.references-intro {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.references-intro h2 {
+    color: #173B35;
+    font-family: "Lora", serif;
+    margin-bottom: 0.75rem;
+}
+
+.reference-section {
+    background-color: #ffffff;
+    border-left: 5px solid #F4C66A;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.reference-section h2 {
+    color: #173B35;
+    font-family: "Lora", serif;
+    margin-bottom: 1rem;
+}
+
+.reference-section ul {
+    padding-left: 1.5rem;
+}
+
+.reference-section li {
+    margin-bottom: 0.8rem;
+    line-height: 1.6;
+}
+
+.reference-section a {
+    color: #17665A;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.reference-section a:hover {
+    color: #A66B13;
+    text-decoration: underline;
+}
+
+.reference-note {
+    background-color: #F7F5EF;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    line-height: 1.7;
+}
+
+@media screen and (max-width: 600px) {
+    .references-container {
+        width: 92%;
+        margin: 2rem auto;
+    }
+
+    .reference-section {
+        padding: 1rem;
+    }
+}

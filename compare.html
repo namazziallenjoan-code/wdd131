@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Compare Cars | Uganda Ride Hub</title>
+    <meta name="description" content="Compare popular cars in Uganda by price, fuel type, vehicle features, advantages, and disadvantages to make informed buying decisions.">
+    <meta name="author" content="Namazzi Allen Joan">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a class="logo" href="index.html">Uganda Ride Hub</a>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cars.html">Explore Cars</a></li>
+                    <li><a href="compare.html" aria-current="page">Compare</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="section-container">
+                <p class="eyebrow">MAKE AN INFORMED DECISION</p>
+                <h1>Compare Your Favourite Cars</h1>
+                <p>
+                    Compare different vehicles by price, fuel type,
+                    features, and practicality to find an option
+                    that suits your needs.
+                </p>
+            </div>
+        </section>
+
+        <section class="section-container">
+            <div class="section-heading">
+                <h2>Vehicle Comparison</h2>
+                <p>Select two vehicles to see how they compare.</p>
+            </div>
+
+            <form id="compare-form" class="compare-form">
+                <div class="compare-selectors">
+                    <div>
+                        <label for="car-one">First vehicle</label>
+                        <select id="car-one" name="car-one" required>
+                            <option value="">Choose first car</option>
+                            <option value="Toyota Premio">Toyota Premio</option>
+                            <option value="Honda Fit">Honda Fit</option>
+                            <option value="Subaru Forester">Subaru Forester</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="car-two">Second vehicle</label>
+                        <select id="car-two" name="car-two" required>
+                            <option value="">Choose second car</option>
+                            <option value="Toyota Premio">Toyota Premio</option>
+                            <option value="Honda Fit">Honda Fit</option>
+                            <option value="Subaru Forester">Subaru Forester</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Compare Vehicles
+                </button>
+            </form>
+
+            <div id="comparison-results" aria-live="polite">
+                <p>Select two different vehicles to begin comparing.</p>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <div class="section-container">
+                <h2>How to Choose the Right Vehicle</h2>
+
+                <div class="benefit-grid">
+                    <article>
+                        <h3>Consider Your Budget</h3>
+                        <p>
+                            Choose a vehicle that fits your purchase
+                            budget and long-term expenses.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Think About Your Needs</h3>
+                        <p>
+                            Consider passenger space, luggage capacity,
+                            and your daily driving requirements.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Research Maintenance</h3>
+                        <p>
+                            Check the availability of spare parts,
+                            mechanics, and servicing.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Uganda Ride Hub</p>
+        <p>Explore. Compare. Choose wisely.</p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+</html>

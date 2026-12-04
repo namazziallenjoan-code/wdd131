@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Reviews | Uganda Ride Hub</title>
+    <meta name="description" content="Read and share car reviews and ratings on Uganda Ride Hub. Share your experiences and help other people make informed vehicle choices.">
+    <meta name="author" content="Namazzi Allen Joan">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a class="logo" href="index.html">Uganda Ride Hub</a>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cars.html">Explore Cars</a></li>
+                    <li><a href="compare.html">Compare</a></li>
+                    <li><a href="reviews.html" aria-current="page">Reviews</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="section-container">
+                <p class="eyebrow">SHARE YOUR EXPERIENCE</p>
+                <h1>Car Reviews and Ratings</h1>
+                <p>
+                    Your experience matters. Share your thoughts
+                    about a vehicle and help other car buyers
+                    make informed decisions.
+                </p>
+            </div>
+        </section>
+
+        <section class="section-container">
+            <div class="section-heading">
+                <h2>Write a Car Review</h2>
+                <p>Complete the form below to share your review.</p>
+            </div>
+
+            <form id="review-form" class="review-form">
+                <fieldset>
+                    <legend>Your Information</legend>
+
+                    <label for="reviewer-name">Full Name</label>
+                    <input
+                        type="text"
+                        id="reviewer-name"
+                        name="reviewer-name"
+                        autocomplete="name"
+                        required
+                        minlength="2"
+                        placeholder="Enter your name"
+                    >
+
+                    <label for="reviewer-email">Email Address</label>
+                    <input
+                        type="email"
+                        id="reviewer-email"
+                        name="reviewer-email"
+                        autocomplete="email"
+                        required
+                        placeholder="Enter your email address"
+                    >
+                </fieldset>
+
+                <fieldset>
+                    <legend>Vehicle Review</legend>
+
+                    <label for="review-car">Select Car Model</label>
+                    <select id="review-car" name="review-car" required>
+                        <option value="">Choose a vehicle</option>
+                        <option value="Toyota Premio">Toyota Premio</option>
+                        <option value="Honda Fit">Honda Fit</option>
+                        <option value="Subaru Forester">Subaru Forester</option>
+                    </select>
+
+                    <label for="car-rating">Your Rating</label>
+                    <select id="car-rating" name="car-rating" required>
+                        <option value="">Select a rating</option>
+                        <option value="5">5 - Excellent</option>
+                        <option value="4">4 - Very Good</option>
+                        <option value="3">3 - Good</option>
+                        <option value="2">2 - Fair</option>
+                        <option value="1">1 - Poor</option>
+                    </select>
+
+                    <label for="review-message">Your Review</label>
+                    <textarea
+                        id="review-message"
+                        name="review-message"
+                        rows="5"
+                        minlength="10"
+                        maxlength="500"
+                        required
+                        placeholder="Share your experience with this vehicle..."
+                    ></textarea>
+                </fieldset>
+
+                <button type="submit" class="primary-button">
+                    Submit Review
+                </button>
+
+                <p id="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="benefits">
+            <div class="section-container">
+                <h2>What Makes a Helpful Review?</h2>
+
+                <div class="benefit-grid">
+                    <article>
+                        <h3>Be Honest</h3>
+                        <p>
+                            Share your genuine opinions about
+                            the vehicle.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Be Specific</h3>
+                        <p>
+                            Mention comfort, fuel use, performance,
+                            and maintenance.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Be Respectful</h3>
+                        <p>
+                            Give useful feedback that helps
+                            other car buyers.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-container">
+            <div class="section-heading">
+                <h2>Community Reviews</h2>
+                <p>Read reviews submitted on this device.</p>
+            </div>
+
+            <div id="review-list" class="review-list" aria-live="polite">
+                <p>No reviews have been submitted yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Uganda Ride Hub</p>
+        <p>Explore. Compare. Choose wisely.</p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+</html>
